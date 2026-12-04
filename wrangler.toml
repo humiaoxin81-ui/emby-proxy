@@ -1,3 +1,7 @@
 name = "emby-proxy"
 main = "worker.js"
 compatibility_date = "2025-01-01"
+
+[[kv_namespaces]]
+binding = "EMBY_KV"
+id = "deb0a1f32c0c45e29431271cf465e50e"
